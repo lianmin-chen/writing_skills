@@ -4,7 +4,7 @@
 
 | Skill | 用途 |
 | --- | --- |
-| [knowledge-outline](knowledge-outline/SKILL.md) | 梳理专业知识的宏观脉络 |
+| [knowledge-outline](knowledge-outline/SKILL.md) | 围绕研究对象，结合材料及可靠专业知识梳理相对独立的宏观脉络 |
 | [outline-refinement](outline-refinement/SKILL.md) | 完善已有框架，形成包含具体认识及论述关系的结构化写作提纲 |
 | [outline-to-draft](outline-to-draft/SKILL.md) | 完善已有内容框架并撰写专业文稿初稿 |
 | [writing-editor](writing-editor/SKILL.md) | 审查、润色或实质性修改已有文稿 |
