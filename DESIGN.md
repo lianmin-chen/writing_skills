@@ -11,6 +11,7 @@
 | Skill | 核心任务 | 交付 |
 | --- | --- | --- |
 | knowledge-outline | 从宏观层次识别专业知识的核心对象、动机、主要内容及关系 | 清晰的知识脉络稿 |
+| outline-refinement | 完善已有框架的必要内容、认识、层次及实际论述关系 | 结构化写作提纲 |
 | outline-to-draft | 完善用户已有的具体内容框架，按论述对象展开必要内容 | 专业文稿初稿 |
 | writing-editor | 依据专业写作标准审查已有文稿并针对实际问题进行编辑 | 审查意见、修订稿或两者 |
 
@@ -36,9 +37,15 @@ knowledge-outline 保持原实现不变。writing-editor 首版合并审查、�
 
 开发原则：以具体、常见且具有明确特殊要求的任务为起点，沉淀有效工作方法与专业经验；不为基础模型的通用能力建立重复指令。参考 [Agent Skills Specification](https://agentskills.io/specification)、[OpenAI Build skills](https://developers.openai.com/plugins/build/skills)、[Anthropic skill-creator](https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md) 与 [Rethinking skills and prompts](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra)。首版为候选实现，范例未逐字审定，独立运行效果待实际使用验证。
 
+## 2026-11-30：新增 outline-refinement
+
+基于已有框架的左逆与右逆初稿实际输出保持了四个主题，专业内容基本合理，但仍有局部论证缺口、重复及补充内容的必要性问题。用户进一步明确需要先完善自己的初步框架，并提供线性空间第一章的递进式连续脉络作为期望认识尺度；交付形式应为有层次的列表及嵌套列表，既明确具体内容、主要认识，也表达实际论述关系。
+
+新增 outline-refinement 候选版，专门处理已有框架的完善，区别于 knowledge-outline 的宏观脉络、outline-to-draft 的正文初稿、writing-editor 的正文编辑。以用户给定的框架为基础，不重新设计整体文稿；补充必要知识、成立条件、依据及中间认识，保留关键公式和论证思路，不展开全文。采用第一章结构化提纲与左逆右逆框架完善两个候选范例；后者基于用户框架与通用数学关系，未对照讲义原文。参考与开发测试独立存放，保持轻量指令，不强制形成串行工作流。现有三个 Skill 无须修改，可独立使用；outline-to-draft 仍可直接局部完善框架，只有用户明确要求先交付提纲时才使用独立提纲任务。实际输出效果与新范例质量待用户实际使用检验。
+
 ## 后续
 
-先实际使用 writing-editor 和 outline-to-draft，结合真实文稿中的问题积累具体诊断与修订经验，不预先扩充大量规范和任务类型。只有存在独特专业经验及可独立评价的交付需求时，才考虑新增研究论证规划等 Skill。保留专业事实、依据、用户意图和修改范围，不追求统一模板或无意义改写。
+先实际使用 writing-editor、outline-to-draft 和 outline-refinement，结合真实文稿中的问题积累具体诊断与修订经验，不预先扩充大量规范和任务类型。只有存在独特专业经验及可独立评价的交付需求时，才考虑新增研究论证规划等 Skill。保留专业事实、依据、用户意图和修改范围，不追求统一模板或无意义改写。
 
 ## 历史与依据
 
