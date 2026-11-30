@@ -1,16 +1,18 @@
 # Writing Skills
 
-面向专业知识与学术写作的轻量 Agent Skills，以人为主导、AI 深度参与的专业认识与写作协作为主要方向，同时支持独立的知识脉络、提纲完善、正文写作与专业编辑任务。
+面向专业知识与学术写作的 Agent Skill。帮助用户围绕主题明确意图、建立专业认识、完善论述脉络、完成具体写作及判断文稿质量。
 
-| Skill | 用途 |
-| --- | --- |
-| [writing-coauthoring](writing-coauthoring/SKILL.md) | 共同理解任务、讨论专业认识与重要取舍、规划论述、写作及完善（协作入口） |
-| [professional-writing](professional-writing/SKILL.md) | 依据已确定的论述脉络，遵循专业写作原则完成文稿（可独立使用或支持协作） |
-| [knowledge-outline](knowledge-outline/SKILL.md) | 围绕研究对象，结合材料及可靠专业知识梳理相对独立的宏观脉络 |
-| [outline-refinement](outline-refinement/SKILL.md) | 完善已有框架，形成包含具体认识及论述关系的结构化写作提纲 |
-| [outline-to-draft](outline-to-draft/SKILL.md) | 完善已有内容框架并撰写专业文稿初稿 |
-| [writing-editor](writing-editor/SKILL.md) | 审查、润色或实质性修改已有文稿 |
+## 当前版本
 
-需要共同讨论与形成认识时使用 writing-coauthoring；确定脉络并授权写作后，使用 professional-writing 完成文稿，建议同时安装两个目录。已有明确论述脉络并希望直接写作时，可独立使用 professional-writing；其他明确任务也可使用相应的专门任务 Skill。无强制全局工作流程；协作授权边界始终有效。完整 Skill 目录包含运行指令和适用参考范例；测试文件用于开发评价。项目定位、调整依据及历史记录见 [DESIGN.md](DESIGN.md)。
+推荐仅安装 [professional-writing](professional-writing/SKILL.md) 完整目录。它是自包含的统一入口，不需要调用其他 Skill。根据用户已经形成的认识与写作准备程度，灵活运用专业认识经验、专业写作经验和协作约定，不规定固定工作流程。
 
-professional-writing 包含统一规范及完整范例副本，可独立安装；现有四个专门写作 Skill 及其原参考资料暂时保留。共享规范与协作配合的实际效果待使用验证。
+- [主文件](professional-writing/SKILL.md)：核心原则、协作约定、参考资料使用方式。
+- [认识经验](professional-writing/references/understanding.md)：不同对象的认识思路、认识目的与深度、系统认识。
+- [写作经验](professional-writing/references/writing.md)：写作方法、质量判断和精选短对照。
+- [宏观脉络范例](professional-writing/references/macro-examples.md) 与 [专业正文范例](professional-writing/references/article-example.md)：按任务及尺度使用。
+
+## 历史版本
+
+原有 writing-coauthoring、knowledge-outline、outline-refinement、outline-to-draft、writing-editor 五个目录暂时保留原样，作为历史实现；不建议与当前统一 Skill 一并安装或启用，避免任务重叠。旧版 professional-writing 的完整参考资料及全部历史 Skill 可在 [此前版本 6be675f](https://github.com/lianmin-chen/writing_skills/tree/6be675fb0f08b145ade77a9158dbab0f567e1e1c) 查看，未入选新版的长文稿及经验记录仍可追溯。项目设计、调整依据与历史记录见 [DESIGN.md](DESIGN.md)。
+
+新版的文件结构和引用已静态核查，实际写作及协作质量待使用验证。
