@@ -4,12 +4,23 @@
 
 ## 当前版本
 
-推荐仅安装 [professional-writing](professional-writing/SKILL.md) 完整目录。它是自包含的统一入口，不需要调用其他 Skill。根据用户已经形成的认识与写作准备程度，灵活运用专业认识经验、专业写作经验和协作约定，不规定固定工作流程。
+推荐仅安装 [professional-writing](professional-writing/SKILL.md) 完整目录。它是自包含的统一入口，不需要调用其他 Skill。根据用户已经形成的认识与写作准备程度，灵活运用专业认识经验、专业写作经验和协作约定，按照明确任务、建立认识、组织论述、完成写作、审阅完善的工作逻辑灵活推进，不重复用户已完成的工作。
 
-- [主文件](professional-writing/SKILL.md)：核心原则、协作约定、参考资料使用方式。
+- [主文件](professional-writing/SKILL.md)：任务判断、工作逻辑、协作与执行边界、参考资料使用方式。
 - [认识经验](professional-writing/references/understanding.md)：不同对象的认识思路、认识目的与深度、系统认识。
-- [写作经验](professional-writing/references/writing.md)：写作方法、质量判断和精选短对照。
+- [写作经验](professional-writing/references/writing.md)：五条核心写作原则、具体方法、质量判断和精选短对照。
 - [宏观脉络范例](professional-writing/references/macro-examples.md) 与 [专业正文范例](professional-writing/references/article-example.md)：按任务及尺度使用。
+
+## 使用方式
+
+在支持 Agent Skills 的环境中安装完整目录，可显式调用 `$professional-writing`，也可通过自然语言描述任务触发（具体自动匹配取决于运行环境）。例如：
+
+- 我想整理一下矩阵函数这部分内容，主要参考指定讲义。
+- 我想从某个研究问题出发，与 AI 共同讨论写作思路。
+- 请完善已有的论述脉络，或按已经确定的脉络完成文稿。
+- 请补充已有文稿中的必要推导、解释，或审阅修改这篇专业文稿。
+
+不必等到写作思路成熟再调用。普通事实查询、单独解题等无需自动使用本 Skill。任务已明确时直接推进；仅确定主题而重要认识目的尚未明确时，先协助明确目的。
 
 ## 历史版本
 
