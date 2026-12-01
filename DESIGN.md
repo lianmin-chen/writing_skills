@@ -1,6 +1,16 @@
 # Writing Skills — 项目设计
 
-**当前方向（2026-11-30）：以人为主导、AI 深度参与的专业认识与写作协作。**
+**当前方向（2026-12-01）：以人为主导、AI 深度参与的专业认识与写作协作。**
+
+## 当前架构
+
+只推荐安装自包含的 [professional-writing](professional-writing/SKILL.md) 完整目录。主文件根据当前任务与用户准备程度指导行动、参考资料读取、协作及交付；认识经验、写作经验、宏观范例和正文范例分别保存在四份 references 文件中。原有五个 Skill 仅作为历史实现保留，不与统一入口同时启用。
+
+本轮依据 [Agent Skills Specification](https://agentskills.io/specification)、[Anthropic Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) 和 [OpenAI Testing Agent Skills Systematically with Evals](https://developers.openai.com/blog/eval-skills) 进行有限优化：精简触发描述；按当前任务组织行动而非固定阶段；集中说明按需读取与用户要求的优先关系；保留专业经验、范例及共识和授权边界。开发验证用例见 [evals/professional-writing.md](evals/professional-writing.md)，不随 Skill 运行时加载。候选版本尚未进行真实模型对照测试，不能据静态检查推断效果提升。
+
+## 历史设计记录
+
+以下保留历次设计与反馈，前段多 Skill 架构仅反映当时的实现，不代表当前推荐架构。
 
 ## 定位
 
